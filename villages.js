@@ -90,9 +90,14 @@ function drawStandard(b){
  let left=x+6;
  if(isTown){
   const badge=ctx.createLinearGradient(0,y,0,y+h);badge.addColorStop(0,'#84a588');badge.addColorStop(1,'#325d51');
-  ctx.fillStyle=badge;ctx.beginPath();ctx.roundRect(x+2,y+2,32,h-4,2);ctx.fill();ctx.font='bold 10px system-ui';ctx.textAlign='center';ctx.fillStyle='#fff8df';ctx.fillText(populationFormat.format(e.town.p).replace('mila','k'),x+18,y+13);
+  ctx.fillStyle=badge;ctx.beginPath();ctx.roundRect(x+2,y+2,32,14,2);ctx.fill();ctx.font='bold 10px system-ui';ctx.textAlign='center';ctx.fillStyle='#fff8df';ctx.fillText(populationFormat.format(e.town.p).replace('mila','k'),x+18,y+13);
   left=x+39;
  }
  ctx.textAlign='left';ctx.font=b.font;ctx.fillStyle=active?'#ffe29c':'#fff1d4';ctx.fillText(e.item.n,left,y+13);
+ if(b.summary){
+  ctx.fillStyle='#ba995f';ctx.fillRect(x+3,y+17,w-6,.6);
+  ctx.font='10px system-ui';ctx.textAlign='center';ctx.fillStyle='#dcd7bb';
+  ctx.fillText(b.summary,x+w/2,y+28);
+ }
  ctx.restore()
 }

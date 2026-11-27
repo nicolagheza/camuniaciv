@@ -11,3 +11,5 @@
 #selection-flash path{fill:none;stroke:#fff0a3;stroke-linejoin:round;vector-effect:non-scaling-stroke;opacity:0;filter:drop-shadow(0 0 2px #f4ba56)}
 .village-preview{display:flex;align-items:center;margin:9px 0 2px;border-block:1px solid #544f40;background:radial-gradient(ellipse at 25% 70%,#424e37,transparent 64%);gap:5px}
 .village-preview canvas{width:44%;height:auto}.village-preview figcaption{font:12px/1.5 system-ui;color:#d4c8ab}
+.brand img{vertical-align:middle;filter:drop-shadow(0 2px 2px #091319)}
+.references{border-top:1px solid var(--edge);padding-top:14px}.references>a{display:grid;grid-template-columns:1.15fr 1fr;gap:8px;margin-top:10px;align-items:center}.references img{display:block;width:100%;border:1px solid var(--edge);border-radius:3px}

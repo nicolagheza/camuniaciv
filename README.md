@@ -16,14 +16,14 @@ Apri [localhost:8000](http://localhost:8000). Il sito è composto da file static
 
 - Premi `/` per cercare un comune, una località o un sito. La selezione illumina il confine e apre la scheda mantenendo l’inquadratura.
 - Usa la rotella o i pulsanti per ingrandire, trascina per spostarti e usa la minimappa per saltare in un’altra zona. Aumentando lo zoom compaiono frazioni e nuclei abitati.
-- Alterna rilievo, densità, abitazioni e confini comunali. Il comando **Siti** mostra musei, castelli, siti archeologici e centrali idroelettriche.
+- Alterna rilievo, densità, abitazioni e territori comunali a esagoni. Il comando **Siti** mostra musei, castelli, siti archeologici e centrali idroelettriche.
 - Usa la classifica e il grafico per confrontare i comuni. Nel dossier trovi anche famiglie, patrimonio abitativo e bilancio demografico.
 
 ## Come leggere i dati
 
 La classifica dei residenti si riferisce al 1° gennaio 2022. Il bilancio demografico riporta separatamente i residenti a fine 2024, la variazione annua, le nascite e i decessi. Le miniature usano gli edifici residenziali del censimento 2021 quando il conteggio è disponibile. Per le altre località la categoria OpenStreetMap determina il modello indicativo.
 
-Le miniature occupano tessere vicine alle coordinate di origine. La quota mostrata al passaggio del mouse è quella della tessera. Il pulsante **Almanacco** raccoglie fonti, date, attribuzioni e metodo cartografico.
+Le miniature occupano tessere vicine alle coordinate di origine. La quota mostrata al passaggio del mouse è quella della tessera. Il pulsante **Civilopedia** raccoglie fonti, date, attribuzioni e metodo cartografico.
 
 ## Contribuire
 

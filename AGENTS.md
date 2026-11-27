@@ -6,10 +6,11 @@ Mantieni l’avvio diretto da `index.html` e l’uso offline. Gli script classic
 
 | Modifica | Punto di ingresso |
 | --- | --- |
+| Perimetri comunali sulla griglia | `territories.js` |
 | Selezione, tessere, hover, zoom, ricerca e livelli | `map.js` |
 | Miniature isometriche e stendardi | `villages.js` |
 | Classifiche, grafico, statistiche comunali e minimappa | `dashboard.js` |
-| Struttura dei pannelli, Almanacco e layout responsive | `index.html`, `style.css` |
+| Struttura dei pannelli, Civilopedia e layout responsive | `index.html`, `style.css` |
 
 ## Dati
 
@@ -18,14 +19,14 @@ Mantieni l’avvio diretto da `index.html` e l’uso offline. Gli script classic
 - `p` indica i residenti. Sul comune si riferisce al 1° gennaio 2022, sulle località ISTAT al censimento 2021. `a` è la superficie comunale in km². `balance2024` contiene residenti a inizio e fine anno, nati e morti.
 - `census` contiene, in ordine, famiglie, abitazioni ed edifici residenziali. Conserva la distinzione tra zero e dato assente. Le località OSM possono avere solo un nome, una posizione e una categoria.
 - `xy` e `rings` usano coordinate locali in chilometri. Da UTM 32N in metri, `x = (E - 600000) / 1000` e `y = (5110000 - N) / 1000`. Tieni separati il punto geografico e la tessera assegnata al simbolo.
-- Quando aggiorni una fonte, verifica copertura e anno per i 41 comuni. Allinea schede, classifica, totali di testata e attribuzioni nell’Almanacco alla serie modificata.
+- Quando aggiorni una fonte, verifica copertura e anno per i 41 comuni. Allinea schede, classifica, totali di testata e attribuzioni nell’Civilopedia alla serie modificata.
 
 ## Verificare una modifica
 
 Per la sintassi degli script, dalla radice:
 
 ```sh
-for file in atlas-data.js villages.js map.js dashboard.js; do
+for file in atlas-data.js villages.js territories.js map.js dashboard.js; do
   node --check "$file" || exit 1
 done
 ```
